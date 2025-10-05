@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Задание 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="header-container">
+        <img src="logo.png" alt="Логотип" class="logo">
+        <h1 class="site-title">Задание 2</h1>
+        <nav class="menu">
+            <ul>
+                <li><a href="#links">Ссылки</a></li>
+                <li><a href="#form">Форма</a></li>
+                <li><a href="#table">Таблица</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section id="links">
+        <h2>Список ссылок</h2>
+        <ul>
+            <li><a href="http://kubsu.ru/">Абсолютная ссылка (http)</a></li>
+            <li><a href="https://kubsu.ru/">Абсолютная ссылка (https)</a></li>
+            <li><a href="https://kubsu.ru/"><img src="./image.jpg" alt="Ссылка-изображение" width="200px" height="150px"></a></li>
+            <li><a href="/about/">Сокращенная на внутреннюю страницу</a></li>
+            <li><a href="/">Сокращенная на главную</a></li>
+            <li><a href="#fragment">Ссылка на фрагмент текущей страницы</a></li>
+            <li><a href="https://example.com/page?x=1&y=2&z=3">Ссылка с 3 параметрами</a></li>
+            <li><a href="https://example.com/item?id=123">Ссылка с id</a></li>
+            <li><a href="./page.html">Относительная ссылка (текущий каталог)</a></li>
+            <li><a href="about/page.html">Относительная ссылка (каталог about)</a></li>
+            <li><a href="../page.html">Относительная ссылка (уровнем выше)</a></li>
+            <li><a href="../../page.html">Относительная ссылка (двумя уровнями выше)</a></li>
+            <li>Это <a href="https://kubsu.ru/">контекстная ссылка</a> внутри абзаца</li>
+            <li><a href="https://example.com/page#section1">Ссылка на фрагмент стороннего сайта</a></li>
+            <li>
+                <img src="./image.jpg" alt="Пример карты" width="200px" height="150px" usemap="#map1">
+                <map name="map1">
+                    <area shape="rect" coords="0,0,100,150" href="https://kubsu.ru/" alt="Прямоугольная область">
+                    <area shape="circle" coords="200,75,50" href="https://example.com" alt="Круглая область">
+                </map>
+            </li>
+            <li><a href="">Ссылка с пустым href</a></li>
+            <li><a>Ссылка без href</a></li>
+            <li><a href="https://example.com/" rel="nofollow">Запрещена для перехода поисковиком</a></li>
+            <li><a href="https://example.com/" rel="nofollow">Запрещена для индексации</a></li>
+            <li>
+                <ol>
+                    <li><a href="https://example.com" title="Первая ссылка">Первая</a></li>
+                    <li><a href="https://kubsu.ru" title="Вторая ссылка">Вторая</a></li>
+                    <li><a href="https://google.com" title="Третья ссылка">Третья</a></li>
+                </ol>
+            </li>
+            <li><a href="ftp://user:password@example.com/myfile.zip">Ссылка на файл FTP</a></li>
+        </ul>
+    </section>
+
+    <section id="table">
+        <h2>Таблица данных</h2>
+        <table>
+            <thead>
+            <tr>
+                <th rowspan="2">№</th>
+                <th colspan="2">Заголовок объединённого блока</th>
+                <th rowspan="2">Объединённая колонка</th>
+            </tr>
+            <tr>
+                <th>Колонка 1</th>
+                <th>Колонка 2</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>1</td>
+                <td colspan="2">Объединённая ячейка</td>
+                <td>Ячейка</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Ячейка</td>
+                <td>Ячейка</td>
+                <td>Ячейка</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Ячейка</td>
+                <td>Ячейка</td>
+                <td>Ячейка</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Ячейка</td>
+                <td>Ячейка</td>
+                <td>Ячейка</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Ячейка</td>
+                <td>Ячейка</td>
+                <td>Ячейка</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>Ячейка</td>
+                <td>Ячейка</td>
+                <td>Ячейка</td>
+            </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="form">
+        <h2>Форма</h2>
+        <form action="#" method="post">
+            <label>ФИО: <input type="text" name="fio" required></label><br>
+            <label>Телефон: <input type="tel" name="phone" required></label><br>
+            <label>Email: <input type="email" name="email" required></label><br>
+            <label>Дата рождения: <input type="date" name="birthdate" required></label><br>
+            <label>Пол:</label><br>
+            <label><input type="radio" name="gender" value="male" required> Мужской</label>
+            <label><input type="radio" name="gender" value="female" required> Женский</label><br>
+            <label>Любимый язык программирования:</label><br>
+            <select name="languages[]" multiple required>
+                <option>Python</option>
+                <option>JavaScript</option>
+                <option>C++</option>
+                <option>Java</option>
+                <option>PHP</option>
+            </select><br>
+            <label>Биография:<br><textarea name="bio" rows="4" cols="40" required></textarea></label><br>
+            <label><input type="checkbox" name="agree" required> С контрактом ознакомлен(а)</label><br>
+            <button type="submit">Сохранить</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© Роман Пасынков, 2025</p>
+</footer>
+</body>
+</html>
